@@ -1,10 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🌌 Explore Gallery
 
-## Getting Started
+This is a Next.js project built with create-next-app
+.
+It is a photo exploration web app that allows users to browse, search, filter, and create photo cards with a modern and animated interface.
 
-First, run the development server:
+🔗 Live Demo
 
-```bash
+👉 Deployed on Vercel: https://explore-gallery-five.vercel.app/
+
+🧱 Tech Stack
+
+⚛️ Framework: Next.js 15
+ (App Router + TypeScript)
+
+🎨 UI Framework: Tailwind CSS
+ + shadcn/ui
+
+🔄 Data Fetching: SWR
+
+🎬 Animation: Framer Motion
+
+🖼️ Icons: Lucide React
+
+🧩 Font: Geist
+
+🚀 Getting Started
+
+Install dependencies:
+
+npm install
+# or
+yarn install
+# or
+pnpm install
+# or
+bun install
+
+
+Run the development server:
+
 npm run dev
 # or
 yarn dev
@@ -12,25 +46,52 @@ yarn dev
 pnpm dev
 # or
 bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open your browser and navigate to:
+👉 http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🧪 Testing the App
 
-## Learn More
+You can test locally by running the dev server and trying the following features:
 
-To learn more about Next.js, take a look at the following resources:
+🖼️ View and scroll through the photo gallery (infinite loading)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+🔍 Search and filter photos
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+💫 View details with animated modal
 
-## Deploy on Vercel
+➕ Create and upload new photos
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+(Optional) If you added tests:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+npm test
+
+🧩 Project Structure
+app/
+ ┣ components/
+ ┣ api/
+ ┣ (routes & pages)
+ ┣ styles/
+ ┗ layout.tsx
+
+
+Main entry: app/page.tsx
+
+🌈 Features
+
+🔍 Search & Filter — Find photos by keyword
+
+♾️ Infinite Scroll — Seamless photo loading
+
+💫 Smooth Animations — Powered by Framer Motion
+
+🎨 Modern UI — Built with Tailwind + shadcn/ui
+
+⚡ Optimized Fonts — Uses Geist for performance
+
+☁️ Deployment
+
+The project is deployed using Vercel.
+You can deploy your own fork easily via:
+🔗 Deploy to Vercel
